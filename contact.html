@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Commissions — Alder & Hearth Woodworks</title>
+<meta name="description" content="Start a custom furniture commission with Alder & Hearth Woodworks." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">Alder <span>&</span> Hearth</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Commissions</a></li>
+    </ul>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Commissions</p>
+      <h2>Let's talk about your piece</h2>
+      <p>Fill out a few details below and I'll follow up within 2–3 business days with rough pricing and timeline. Commissions are currently booking for late 2026.</p>
+    </div>
+
+    <div class="contact-layout">
+      <div>
+        <div class="info-card">
+          <h3>Reach out directly</h3>
+          <ul class="info-list">
+            <li><span class="label">Email</span> <a href="mailto:hello@alderandhearth.com">hello@alderandhearth.com</a></li>
+            <li><span class="label">Phone</span> <span>(555) 019-2834</span></li>
+            <li><span class="label">Shop</span> <span>Asheville, NC — by appointment</span></li>
+            <li><span class="label">Instagram</span> <a href="https://instagram.com" target="_blank" rel="noopener">@alderandhearth</a></li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>Good to know</h3>
+          <ul class="info-list">
+            <li><span class="label">Lead time</span> <span>6–10 weeks</span></li>
+            <li><span class="label">Typical range</span> <span>$1,200 – $8,000</span></li>
+            <li><span class="label">Shipping</span> <span>Local delivery or crated freight</span></li>
+            <li><span class="label">Deposit</span> <span>50% to start the queue</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-row two-col">
+          <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="piece-type">What are you looking for?</label>
+          <select id="piece-type" name="piece_type">
+            <option>Dining table</option>
+            <option>Chairs / seating</option>
+            <option>Cabinet / casework</option>
+            <option>Small object (cutting board, box, etc.)</option>
+            <option>Something else</option>
+          </select>
+        </div>
+
+        <div class="form-row two-col">
+          <div>
+            <label for="wood">Wood preference</label>
+            <input type="text" id="wood" name="wood_preference" placeholder="e.g. walnut, white oak, no preference" />
+          </div>
+          <div>
+            <label for="budget">Rough budget</label>
+            <input type="text" id="budget" name="budget" placeholder="e.g. $2,000–3,000" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="details">Tell me about the piece</label>
+          <textarea id="details" name="details" placeholder="Dimensions, where it'll live, style you like, timeline — whatever you've got." required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Send inquiry</button>
+        <p class="form-note">This form sends directly to my inbox via Formspree — no account or spam list, just a straight email.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>&copy; <span id="year"></span> Alder & Hearth Woodworks</span>
+    <ul class="footer-social">
+      <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="mailto:hello@alderandhearth.com">hello@alderandhearth.com</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

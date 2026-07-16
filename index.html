@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Alder & Hearth Woodworks — Handcrafted Furniture</title>
+<meta name="description" content="Handmade solid-wood furniture and custom commissions. Browse the portfolio, learn the process, and get in touch about a piece for your home." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">Alder <span>&</span> Hearth</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Commissions</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-media">
+    <img src="images/gallery/hero.jpg" alt="Walnut dining table in a sunlit workshop" onerror="this.style.display='none'" />
+  </div>
+  <div class="hero-content">
+    <p class="eyebrow">Solid Wood Furniture &middot; Made to Order</p>
+    <h1>Furniture built to outlast the house it sits in.</h1>
+    <p>One-person shop crafting tables, chairs, and casework from sustainably sourced hardwood — joined by hand, finished slow.</p>
+  </div>
+</section>
+
+<section id="work">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Selected Work</p>
+      <h2>Recent pieces</h2>
+      <p>A mix of client commissions and studio pieces. Click any photo for details on wood species, joinery, and dimensions.</p>
+    </div>
+
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="tables">Tables</button>
+      <button class="filter-btn" data-filter="seating">Seating</button>
+      <button class="filter-btn" data-filter="casework">Casework</button>
+      <button class="filter-btn" data-filter="small">Small Objects</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Gallery items are rendered by js/main.js from the PIECES array -->
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>Have something in mind?</h2>
+    <p>Commissions are open for late 2026. Tables, chairs, and built-ins welcome — send a few details and a rough budget to start the conversation.</p>
+    <br />
+    <a href="contact.html" class="btn btn-outline">Start a commission</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>&copy; <span id="year"></span> Alder & Hearth Woodworks</span>
+    <ul class="footer-social">
+      <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="mailto:hello@alderandhearth.com">hello@alderandhearth.com</a></li>
+    </ul>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">&times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev">&#8249;</button>
+  <button class="lightbox-nav lightbox-next" id="lightboxNext">&#8250;</button>
+  <div class="lightbox-inner">
+    <img id="lightboxImg" src="" alt="" />
+    <div class="lightbox-caption">
+      <span class="piece-name" id="lightboxName"></span>
+      <span class="piece-meta" id="lightboxMeta"></span>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

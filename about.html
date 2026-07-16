@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About — Alder & Hearth Woodworks</title>
+<meta name="description" content="The story, workshop, and process behind Alder & Hearth Woodworks." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">Alder <span>&</span> Hearth</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Work</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Commissions</a></li>
+    </ul>
+  </div>
+</header>
+
+<section>
+  <div class="container about-layout">
+    <div class="about-portrait">
+      <img src="images/about/portrait.jpg" alt="Portrait of the woodworker in the shop" onerror="this.src='images/about/placeholder.svg'" />
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow">About the Shop</p>
+      <h2>Every piece starts as a rough board and a plan on graph paper.</h2>
+      <p>I've been building furniture for twelve years, the last six of them full time out of a converted garage shop. What started as a way to furnish my own apartment turned into building for friends, then friends of friends, and eventually a small backlog of commissions that keeps the lights on.</p>
+      <p>I work almost entirely in solid hardwood — walnut, white oak, and cherry most often — sourced from a small sawmill a couple hours from the shop. Joinery is cut by hand or with hand tools wherever it makes sense: mortise and tenon, dovetails, wedged through-tenons. Finishes are simple oil-and-wax blends that age instead of yellow.</p>
+      <p>No two pieces are identical, even when the drawings say they should be — wood has opinions, and a lot of the job is listening to them before the glue goes on.</p>
+
+      <div class="stats-row">
+        <div class="stat">
+          <span class="stat-num">12</span>
+          <span class="stat-label">Years Building</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">140+</span>
+          <span class="stat-label">Pieces Delivered</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Solid Wood</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">How a Commission Works</p>
+      <h2>From sketch to delivery</h2>
+      <p>Custom pieces typically take 6–10 weeks in the queue, depending on complexity and species availability.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-card">
+        <span class="num">01</span>
+        <h3>Design conversation</h3>
+        <p>We talk through dimensions, wood species, and how the piece needs to live in your space — usually over a call plus a couple of sketches.</p>
+      </div>
+      <div class="process-card">
+        <span class="num">02</span>
+        <h3>Material & build</h3>
+        <p>Boards are selected and milled specifically for your piece, then joined and shaped in the shop. Progress photos go out along the way.</p>
+      </div>
+      <div class="process-card">
+        <span class="num">03</span>
+        <h3>Finish & delivery</h3>
+        <p>Hand-rubbed oil and wax finish, then local delivery or crated freight shipping depending on where you are.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>Curious what it'd cost?</h2>
+    <p>Send over rough dimensions, a wood preference, and a budget range — happy to give a straight answer.</p>
+    <br />
+    <a href="contact.html" class="btn btn-outline">Get in touch</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>&copy; <span id="year"></span> Alder & Hearth Woodworks</span>
+    <ul class="footer-social">
+      <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="mailto:hello@alderandhearth.com">hello@alderandhearth.com</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
