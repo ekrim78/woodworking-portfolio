@@ -12,66 +12,57 @@ if (navToggle && navLinks) {
 }
 
 // ---------- Gallery data ----------
-// Replace image paths with your own processed (white-background) photos.
-// Run tools/remove_bg.py on your raw photos first — see tools/README.md.
+// Update name/wood/dims for each piece with your real specs.
 const PIECES = [
   {
-    name: "Live-Edge Walnut Dining Table",
-    category: "tables",
-    image: "images/gallery/placeholder-1.svg",
-    wood: "Black walnut, steel base",
-    dims: '84" L x 38" W x 30" H',
+    name: "Oak Sideboard",
+    category: "casework",
+    image: "images/gallery/oak-sideboard-angle.jpg",
+    wood: "Solid white oak, spalted wood door panel",
+    dims: "Dimensions on request",
     wide: true,
   },
   {
-    name: "White Oak Dovetailed Sideboard",
+    name: "Oak Sideboard",
     category: "casework",
-    image: "images/gallery/placeholder-2.svg",
-    wood: "White oak, brass hardware",
-    dims: '62" L x 20" W x 32" H',
+    image: "images/gallery/oak-sideboard-front.jpg",
+    wood: "Solid white oak, spalted wood door panel",
+    dims: "Dimensions on request",
   },
   {
-    name: "Windsor-Style Side Chair",
-    category: "seating",
-    image: "images/gallery/placeholder-3.svg",
-    wood: "Steam-bent hickory, pine seat",
-    dims: '20" W x 22" D x 38" H',
-  },
-  {
-    name: "Cherry Cutting Board Set",
-    category: "small",
-    image: "images/gallery/placeholder-4.svg",
-    wood: "Cherry, maple, walnut",
-    dims: 'Various, 12"–18" L',
-  },
-  {
-    name: "Trestle Farm Table",
-    category: "tables",
-    image: "images/gallery/placeholder-5.svg",
-    wood: "White oak",
-    dims: '96" L x 40" W x 30" H',
-  },
-  {
-    name: "Ladder-Back Dining Chairs (Set of 6)",
-    category: "seating",
-    image: "images/gallery/placeholder-6.svg",
-    wood: "Black walnut, rush seats",
-    dims: '18" W x 20" D x 40" H',
-  },
-  {
-    name: "Floating Bathroom Vanity",
+    name: "Walnut Cabinet",
     category: "casework",
-    image: "images/gallery/placeholder-7.svg",
-    wood: "Walnut, waterproof finish",
-    dims: '48" L x 21" W x 20" H',
-    wide: true,
+    image: "images/gallery/walnut-cabinet-front.jpg",
+    wood: "Solid walnut, bone/fretwork inlay door",
+    dims: "Dimensions on request",
   },
   {
-    name: "Dovetailed Jewelry Box",
+    name: "Walnut Cabinet",
+    category: "casework",
+    image: "images/gallery/walnut-cabinet-drawers.jpg",
+    wood: "Solid walnut, dovetailed drawers",
+    dims: "Dimensions on request",
+  },
+  {
+    name: "Walnut Keepsake Box",
     category: "small",
-    image: "images/gallery/placeholder-8.svg",
-    wood: "Maple, walnut, velvet lining",
-    dims: '10" L x 7" W x 4" H',
+    image: "images/gallery/walnut-box-closed.jpg",
+    wood: "Solid walnut, figured wood lid",
+    dims: "Dimensions on request",
+  },
+  {
+    name: "Walnut Keepsake Box",
+    category: "small",
+    image: "images/gallery/walnut-box-open.jpg",
+    wood: "Solid walnut, compartmented interior",
+    dims: "Dimensions on request",
+  },
+  {
+    name: "Walnut Keepsake Box",
+    category: "small",
+    image: "images/gallery/walnut-box-detail.jpg",
+    wood: "Solid walnut, mitered corner detail",
+    dims: "Dimensions on request",
   },
 ];
 
